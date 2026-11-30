@@ -1,34 +1,43 @@
-# Visit https://github.com/lowlighter/metrics/blob/master/action.yml for full reference
+# Regenerates github-metrics.svg (shown in README.md) once a day.
+# Reference: https://github.com/lowlighter/metrics/blob/master/action.yml
+#
+# Requires repository secret METRICS_TOKEN: a personal access token with
+# read access to your public profile data (classic: no scopes needed for public
+# data; add read:user for more detail).
 name: Metrics
+
 on:
-  # Schedule updates (each hour)
-  schedule: [{cron: "0 10 * * *"}]
-  # Lines below let you run workflow manually and on each commit
+  schedule:
+    - cron: "17 3 * * *"
   workflow_dispatch:
-  push: {branches: ["master", "main"]}
+  push:
+    branches: [main]
+    paths: [.github/workflows/metrics.yml]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: metrics
+  cancel-in-progress: true
+
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
-      contents: write
+      contents: write   # commits the regenerated SVG
     steps:
-      - uses: lowlighter/metrics@latest
+      - uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
         with:
-          # Your GitHub token
-          # The following scopes are required:
-          #  - public_access (default scope)
-          # The following additional scopes may be required:
-          #  - read:org      (for organization related metrics)
-          #  - read:user     (for user related data)
-          #  - read:packages (for some packages related data)
-          #  - repo          (optional, if you want to include private repositories)
           token: ${{ secrets.METRICS_TOKEN }}
-
-          # Options
           user: shaposhnikoff
+          filename: github-metrics.svg
           template: classic
           base: header, activity, community, repositories, metadata
-          config_timezone: Kiev/Ukraine
+          config_timezone: Europe/Kyiv
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
+          plugin_languages: yes
+          plugin_languages_ignored: html, css, jupyter notebook
           plugin_lines: yes
