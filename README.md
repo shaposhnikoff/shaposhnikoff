@@ -21,7 +21,7 @@ ESP32 displays.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/shaposhnikoff/gospot-radio"><img src="assets/gospot.jpg" alt="GoSpot dashboard preview"></a>
+<a href="https://github.com/shaposhnikoff/gospot-radio"><img src="assets/gospot-thumb.jpg" alt="GoSpot: Pi-Star without PHP, Go + Svelte dashboard on Raspberry Pi"></a>
 <b><a href="https://github.com/shaposhnikoff/gospot-radio">gospot-radio</a></b><br>
 Digital-voice hotspot dashboard and radio stack for Raspberry Pi. Pi-Star compatible, PHP-free, shipped from its own apt repo.<br>
 <sub>Go · Svelte · Debian packaging</sub>
