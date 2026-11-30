@@ -1,92 +1,82 @@
-# 👋 Hi, I'm Max Shaposhnikov
+<div align="center">
 
-🚀 Senior DevOps / Platform Engineer with 20+ years of experience building, automating, and scaling infrastructure for enterprise clients. Currently working at **SoftServe** on platform engineering initiatives.
+# Max Shaposhnikov
 
----
+**Senior / Principal DevOps & Platform Engineer** · Kyiv, Ukraine · ham radio **UT3UDX**
 
-## 🛠️ Tech Stack
+[![Website](https://img.shields.io/badge/shaposhnikoff.dev-1f2328?style=flat-square)](https://shaposhnikoff.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaposhnikovmaksym)
+[![Contact](https://img.shields.io/badge/Contact-555?style=flat-square)](https://shaposhnikoff.dev/contact/)
 
-### ☁️ Cloud & Infrastructure
+</div>
 
-[![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com)
-[![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://azure.microsoft.com)
-[![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)](https://terraform.io)
-[![Terragrunt](https://img.shields.io/badge/Terragrunt-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)](https://terragrunt.gruntwork.io)
-[![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://kubernetes.io)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docker.com)
-[![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)](https://ansible.com)
-[![Packer](https://img.shields.io/badge/Packer-02A8EF?style=for-the-badge&logo=packer&logoColor=white)](https://packer.io)
+20+ years in infrastructure: from bare-metal sysadmin to multi-account cloud
+platforms. At **SoftServe** I build platforms for enterprise clients on
+**AWS** and **Azure**: Terraform, Kubernetes, CI/CD, observability, security
+and cost. In my spare time I write tools for amateur radio, home solar and
+ESP32 displays.
 
-### 💻 Development & Automation
+## Projects
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
-[![n8n](https://img.shields.io/badge/n8n-41B883?style=for-the-badge&logo=n8n&logoColor=white)](https://n8n.io)
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/shaposhnikoff/gospot-radio"><img src="assets/gospot.jpg" alt="GoSpot dashboard preview"></a>
+<b><a href="https://github.com/shaposhnikoff/gospot-radio">gospot-radio</a></b><br>
+Digital-voice hotspot dashboard and radio stack for Raspberry Pi. Pi-Star compatible, PHP-free, shipped from its own apt repo.<br>
+<sub>Go · Svelte · Debian packaging</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/shaposhnikoff/esp32-deye-hmi"><img src="assets/deye-hmi.jpg" alt="Deye HMI showing battery 92%, inverter normal"></a>
+<b><a href="https://github.com/shaposhnikoff/esp32-deye-hmi">esp32-deye-hmi</a></b><br>
+7" wall display for a Deye hybrid inverter: battery, load, grid and the Kyiv power-outage schedule.<br>
+<sub>ESP32-S3 · LVGL · Prometheus</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/shaposhnikoff/esp32-ukraine-alert-map"><img src="assets/alert-map.jpg" alt="Air-alert map of Kyiv region on an ESP32 display"></a>
+<b><a href="https://github.com/shaposhnikoff/esp32-ukraine-alert-map">esp32-ukraine-alert-map</a></b><br>
+Live air-alert map for Kyiv and Kyiv Oblast on a touchscreen, with ready-to-flash firmware.<br>
+<sub>ESP32-S3 · LVGL · C++</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/shaposhnikoff/hoseline-bm-console-player"><img src="assets/hoseline.jpg" alt="BrandMeister Hoseline web player"></a>
+<b><a href="https://github.com/shaposhnikoff/hoseline-bm-console-player">hoseline-bm-console-player</a></b><br>
+Listen to BrandMeister DMR talkgroups in a local web dashboard or in the terminal.<br>
+<sub>Python · mpv</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/shaposhnikoff/esp32-weather-station"><img src="assets/weather-station.jpg" alt="ESP32 weather station forecast screen"></a>
+<b><a href="https://github.com/shaposhnikoff/esp32-weather-station">esp32-weather-station</a></b><br>
+Touch weather station on a 1024×600 display with Open-Meteo forecasts and offline cache.<br>
+<sub>ESP32-S3 · LVGL</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/shaposhnikoff/esp32-weather-clock"><img src="assets/weather-clock.jpg" alt="ESP32 flip clock showing 20:11"></a>
+<b><a href="https://github.com/shaposhnikoff/esp32-weather-clock">esp32-weather-clock</a></b><br>
+Flip-style clock with NTP sync and current weather.<br>
+<sub>ESP32-S3 · LVGL</sub>
+</td>
+</tr>
+</table>
 
-### 🔄 CI/CD & SCM
+**Also:**
+[kvpass](https://github.com/shaposhnikoff/kvpass): `pass`-style CLI on Azure Key Vault ·
+[template](https://github.com/shaposhnikoff/template): GitHub repo hardening kit ·
+[wsprbeacon](https://github.com/shaposhnikoff/wsprbeacon): WSPR beacon via hamlib ·
+[cw-trainer](https://github.com/shaposhnikoff/cw-trainer): Morse trainer for iambic paddles ·
+[mikrotik-wg-flask](https://github.com/shaposhnikoff/mikrotik-wg-flask): WireGuard configs for RouterOS ·
+[deye-6-modbus-management](https://github.com/shaposhnikoff/deye-6-modbus-management): read-only Modbus monitoring
 
-[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
-[![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com)
-[![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)](https://jenkins.io)
+## Stack
 
-### 📊 Observability & Security
+[![Stack](https://skillicons.dev/icons?i=aws,azure,terraform,kubernetes,docker,ansible,githubactions,gitlab,jenkins,prometheus,grafana,py,go,bash,linux,raspberrypi&perline=16)](https://skillicons.dev)
 
-[![Dynatrace](https://img.shields.io/badge/Dynatrace-1496FF?style=for-the-badge&logo=dynatrace&logoColor=white)](https://dynatrace.com)
-[![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)](https://splunk.com)
-[![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)](https://grafana.com)
-[![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)](https://prometheus.io)
+## Off the clock
 
-### 🗄️ Data & Messaging
-
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgresql.org)
-[![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io)
-[![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)](https://snowflake.com)
-
----
-
-## 🌟 What I Do
-
-- 🏗️ **Platform Engineering** — designing and maintaining developer platforms, internal tooling, and golden paths
-- ☁️ **Cloud Architecture** — multi-cloud infrastructure design on AWS & Azure with IaC-first approach
-- 🔄 **GitLab → GitHub Migrations** — large-scale enterprise SCM migrations with zero data loss
-- 📉 **FinOps** — cloud cost optimization, tagging strategies, rightsizing
-- 🤖 **Workflow Automation** — self-hosted n8n + AI agents + Python for intelligent automation pipelines
-- 📡 **Observability** — from Splunk Cloud to Dynatrace full-stack monitoring
-- 🏠 **Home Automation** — Home Assistant, Tasmota, Shelly, MikroTik, ESP32, Victron MPPT
-
----
-
-## 🔭 Currently Working On
-
-🔀 Finalizing a large-scale **GitLab → GitHub migration** for an enterprise client (repo archiving, access rights cleanup, registry decommission)
-
-🤖 Building **AI-powered automation workflows** with self-hosted n8n + Claude AI + Python task runner
-
-📡 Playing with **MikroTik network observability** — rsyslog, SNMP, Grafana dashboards
-
----
-
-## 📻 Beyond the Terminal
-
-- 📡 Licensed **Amateur Radio Operator** — callsign **UT3UDX** (Yaesu FT-891 & FTDX10, CW double paddle)
-- 🏠 DIY home automation enthusiast (ESP32, 18650, solar Victron MPPT)
-- 🌱 Living between Kyiv and the village — work from anywhere, build everywhere
-
----
-
-## 📫 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shaposhnikovmaksym)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shaposhnikoff)
-
----
-
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shaposhnikoff&show_icons=true&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shaposhnikoff&layout=compact&theme=dark&hide_border=true)
-
----
-
-*"Infrastructure is code. Code is craft. Craft takes time."*
+Licensed radio amateur **UT3UDX** (KN88): Yaesu FTDX10 and FT-891, FT8, WSPR,
+SSB, learning CW. DMR and C4FM through my own hotspot. Notes on homelab,
+networking and radio at [shaposhnikoff.dev](https://shaposhnikoff.dev).
