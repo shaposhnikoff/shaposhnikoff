@@ -21,30 +21,44 @@ ESP32 displays.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/shaposhnikoff/gospot-radio"><img src="assets/gospot.jpg" alt="GoSpot dashboard preview"></a>
+<a href="https://github.com/shaposhnikoff/gospot-radio"><img src="assets/gospot-thumb.jpg" alt="GoSpot: Pi-Star without PHP, Go + Svelte dashboard on Raspberry Pi"></a>
 <b><a href="https://github.com/shaposhnikoff/gospot-radio">gospot-radio</a></b><br>
 Digital-voice hotspot dashboard and radio stack for Raspberry Pi. Pi-Star compatible, PHP-free, shipped from its own apt repo.<br>
 <sub>Go · Svelte · Debian packaging</sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/shaposhnikoff/hoseline-bm-console-player"><img src="assets/hoseline-radio.jpg" alt="Radio desk with laptop, handheld radio and antenna sending signals around the globe"></a>
+<b><a href="https://github.com/shaposhnikoff/hoseline-bm-console-player">hoseline-bm-console-player</a></b><br>
+Listen to BrandMeister DMR talkgroups in a local web dashboard or in the terminal, with optional recording.<br>
+<sub>Python · mpv</sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/shaposhnikoff/esp32-deye-hmi"><img src="assets/deye-hmi.jpg" alt="Deye HMI showing battery 92%, inverter normal"></a>
 <b><a href="https://github.com/shaposhnikoff/esp32-deye-hmi">esp32-deye-hmi</a></b><br>
 7" wall display for a Deye hybrid inverter: battery, load, grid and the Kyiv power-outage schedule.<br>
 <sub>ESP32-S3 · LVGL · Prometheus</sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/shaposhnikoff/deye-6-modbus-management"><img src="assets/deye-modbus.jpg" alt="Raspberry Pi reading a solar inverter over RS-485 into dashboards"></a>
+<b><a href="https://github.com/shaposhnikoff/deye-6-modbus-management">deye-6-modbus-management</a></b><br>
+Read-only Modbus RTU monitoring for a Deye SUN-6K on a Raspberry Pi. Function code 03 only: it cannot change inverter settings.<br>
+<sub>Python · Modbus RTU · Prometheus</sub>
+</td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="https://github.com/shaposhnikoff/solarman-deye-prometheus-grafana-"><img src="assets/solarman.jpg" alt="Solar inverter with a Wi-Fi logger feeding a home server and dashboards"></a>
+<b><a href="https://github.com/shaposhnikoff/solarman-deye-prometheus-grafana-">solarman-deye-prometheus-grafana-</a></b><br>
+Prometheus exporter for Deye inverters with a Solarman V5 Wi-Fi logger: polls it on the local network, ready for Grafana.<br>
+<sub>Python · Docker · Prometheus · Grafana</sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://github.com/shaposhnikoff/esp32-ukraine-alert-map"><img src="assets/alert-map.jpg" alt="Air-alert map of Kyiv region on an ESP32 display"></a>
 <b><a href="https://github.com/shaposhnikoff/esp32-ukraine-alert-map">esp32-ukraine-alert-map</a></b><br>
 Live air-alert map for Kyiv and Kyiv Oblast on a touchscreen, with ready-to-flash firmware.<br>
 <sub>ESP32-S3 · LVGL · C++</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/shaposhnikoff/hoseline-bm-console-player"><img src="assets/hoseline.jpg" alt="BrandMeister Hoseline web player"></a>
-<b><a href="https://github.com/shaposhnikoff/hoseline-bm-console-player">hoseline-bm-console-player</a></b><br>
-Listen to BrandMeister DMR talkgroups in a local web dashboard or in the terminal.<br>
-<sub>Python · mpv</sub>
 </td>
 </tr>
 <tr>
@@ -68,8 +82,7 @@ Flip-style clock with NTP sync and current weather.<br>
 [template](https://github.com/shaposhnikoff/template): GitHub repo hardening kit ·
 [wsprbeacon](https://github.com/shaposhnikoff/wsprbeacon): WSPR beacon via hamlib ·
 [cw-trainer](https://github.com/shaposhnikoff/cw-trainer): Morse trainer for iambic paddles ·
-[mikrotik-wg-flask](https://github.com/shaposhnikoff/mikrotik-wg-flask): WireGuard configs for RouterOS ·
-[deye-6-modbus-management](https://github.com/shaposhnikoff/deye-6-modbus-management): read-only Modbus monitoring
+[mikrotik-wg-flask](https://github.com/shaposhnikoff/mikrotik-wg-flask): WireGuard configs for RouterOS
 
 ## Stack
 
