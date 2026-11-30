@@ -27,7 +27,7 @@ Digital-voice hotspot dashboard and radio stack for Raspberry Pi. Pi-Star compat
 <sub>Go · Svelte · Debian packaging</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/shaposhnikoff/hoseline-bm-console-player"><img src="assets/hoseline.jpg" alt="Radio desk with laptop, handheld radio and antenna sending signals around the globe"></a>
+<a href="https://github.com/shaposhnikoff/hoseline-bm-console-player"><img src="assets/hoseline-radio.jpg" alt="Radio desk with laptop, handheld radio and antenna sending signals around the globe"></a>
 <b><a href="https://github.com/shaposhnikoff/hoseline-bm-console-player">hoseline-bm-console-player</a></b><br>
 Listen to BrandMeister DMR talkgroups in a local web dashboard or in the terminal, with optional recording.<br>
 <sub>Python · mpv</sub>
